@@ -1,6 +1,6 @@
 {
   "name": "dsh-thanks-carl",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "icon": "./icon.svg",
   "description": "Local Carl companion for DSH: 12 AI sprite actions, pat reactions, focus timer, quick menu and reminders",
   "type": "module",
@@ -22,7 +22,7 @@
     "url": "https://github.com/gongfpp/dsh-thanks-carl/issues"
   },
   "engines": {
-    "dsh": ">=0.2.1-0 <0.3.0-0",
+    "dsh": ">=0.2.1-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0",
     "node": ">=22.12"
   },
   "exports": {
@@ -83,7 +83,7 @@
     ],
     "capabilities": {},
     "compatibility": {
-      "dsh": ">=0.2.1-0 <0.3.0-0",
+      "dsh": ">=0.2.1-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0",
       "node": ">=22.12"
     },
     "permissions": {}

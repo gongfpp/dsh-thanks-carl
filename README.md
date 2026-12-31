@@ -42,12 +42,12 @@
 在 DSH 的插件市场里安装「谢谢卡尔」，或用命令行安装 / 更新到当前正式版本：
 
 ```powershell
-dsh plugin --profile web add dsh-thanks-carl@0.3.0
+dsh plugin --profile web add dsh-thanks-carl@0.4.0
 ```
 
 装好后**重启一次 `dsh web`**，再刷新页面。已有安装也可以在插件市场里更新；插件列表里的名字会跟随界面语言显示为「谢谢卡尔」或「Thanks Carl」。本地链接开发安装与市场安装不同，不需要覆盖你的开发链接。
 
-这里的 **0.3.0 是卡尔插件版本**；支持的 DSH 仍为 `>=0.2.1-0 <0.3.0-0`（Web GUI），不是 DSH 0.3。页面需在 `https` 或 `localhost` 下打开；浏览器过旧或被禁用本地存储时会自动停用，不影响 DSH 本身。
+这里的 **0.4.0 是卡尔插件版本**，与 DSH 的版本号相互独立；支持 DSH Web `>=0.2.1-0 <0.3.0-0`、`>=0.3.0-0 <0.4.0-0` 与 `>=0.4.0-0 <0.5.0-0`（0.2.1 起至 0.4.x 的预发布与正式版本，已在 0.4.0-rc.2 实测）。页面需在 `https` 或 `localhost` 下打开；浏览器过旧或被禁用本地存储时会自动停用，不影响 DSH 本身。
 
 ## 使用
 
@@ -85,7 +85,7 @@ dsh plugin --profile web add dsh-thanks-carl@0.3.0
 
 ## 兼容性与限制
 
-- DeepSeek Harness `>=0.2.1-0 <0.3.0-0`（Web GUI），Node.js `>=22.12`。
+- DeepSeek Harness `>=0.2.1-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0`（Web GUI，0.2.1 起至 0.4.x），Node.js `>=22.12`。
 - 需要支持 Web Locks 的现代浏览器（Chrome / Edge / Firefox / Safari 近期版本）。
 - 页面要开着才可能提醒；关掉浏览器就不会响，也不会弹系统通知。
 - 后台标签页或电脑睡眠期间错过的提醒不会补发。
@@ -145,9 +145,9 @@ A quiet, local Carl companion for [DeepSeek Harness](https://github.com/deepseek
 - No network, telemetry, chat reading or model calls. Closed pages do not send system notifications.
 
 ```powershell
-dsh plugin --profile web add dsh-thanks-carl@0.3.0
+dsh plugin --profile web add dsh-thanks-carl@0.4.0
 ```
 
-Restart `dsh web` once, then reload. Settings: Plugins → Installed → dsh-thanks-carl → Plugin settings. **Plugin 0.3.0 still requires DSH 0.2.1+ (<0.3)** and Node 22.12+. The 7-second GIF shows actual 0.3.0 interactions in an isolated DSH instance. MIT for code; the Carl photo is provided for personal, non-commercial use with this plugin only.
+Restart `dsh web` once, then reload. Settings: Plugins → Installed → dsh-thanks-carl → Plugin settings. **Plugin 0.4.0 is a plugin version independent of the DSH version; it supports DSH `>=0.2.1-0 <0.3.0-0 || >=0.3.0-0 <0.4.0-0 || >=0.4.0-0 <0.5.0-0` (0.2.1 through 0.4.x, verified on 0.4.0-rc.2)** and Node 22.12+. The 7-second GIF shows actual 0.3.0 interactions in an isolated DSH instance. MIT for code; the Carl photo is provided for personal, non-commercial use with this plugin only.
 
 Related local plugins: [dsh-cost-voice](https://github.com/gongfpp/dsh-cost-voice) (per-turn spend voice announcements) and [dsh-novel-fish](https://github.com/gongfpp/dsh-novel-fish) (read local novels under the chat without sending them to the model).
